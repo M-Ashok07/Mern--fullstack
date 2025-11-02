@@ -1,11 +1,12 @@
 import { useContext, useState } from "react";
+import { UserContext } from "../../context/UserContext";
 import AuthLayout from "../../components/layouts/AuthLayout";
 import { Link, useNavigate } from "react-router-dom";
 import Input from "../../components/Inputs/Input";
 import { validateEmail } from "../../utils/helper";
 import axiosInstance from "../../utils/axiosInstance";
 import { API_PATHS } from "../../utils/apiPaths";
-import { UserContext } from "../../context/userContext";
+
 
 const LoginPage = () => {
     const [email, setEmail] = useState('');
